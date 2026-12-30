@@ -1002,13 +1002,13 @@
   },
   {
     "day": "2026-12-30",
-    "at": "2026-12-30T06:27:08.693Z",
+    "at": "2026-12-30T19:31:16.214Z",
     "dau": null,
     "wau": null,
     "mau": null,
     "installs": null,
-    "npmLastWeek": 245687,
-    "stars": 503,
-    "forks": 91
+    "npmLastWeek": 277087,
+    "stars": 510,
+    "forks": 94
   }
 ]
